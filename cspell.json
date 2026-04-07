@@ -1,0 +1,89 @@
+{
+    "version": "0.2",
+    "dictionaryDefinitions": [
+        {
+            "name": "laravel-words",
+            "path": "./cspell-dictionary.txt",
+            "addWords": true
+        }
+    ],
+    "dictionaries": [
+        "laravel-words",
+        "php",
+        "html",
+        "css",
+        "typescript"
+    ],
+"words": [
+        "forelse",
+        "endforelse",
+        "endforeach",
+        "endfor",
+        "endauth",
+        "endif",
+        "endcomponent",
+        "endpush",
+        "endphp",
+        "endswitch",
+        "ucfirst",
+        "isset",
+        "netbanking",
+        "wishlisted",
+        "Queueable",
+        "Mailables",
+        "enctype",
+        "onclick",
+        "onchange",
+        "linecap",
+        "linejoin",
+        "evenodd",
+        "maxlength",
+        "stylesheet",
+        "rgba",
+        "Lightbox",
+        "Paytm",
+        "Swal",
+        "whsec",
+        "vite",
+        "Segoe",
+        "Roboto",
+        "Neue",
+        "amet",
+        "consectetur",
+        "adipiscing",
+        "elit",
+        "eiusmod",
+        "tempor",
+        "incididunt",
+        "gcash",
+        "Flowy",
+        "streetwear",
+        "Crossbody",
+        "crossbody",
+        "footbed",
+        "Strappy",
+        "strappy"
+    ],
+    "ignorePaths": [
+        "node_modules/**",
+        "vendor/**",
+        "storage/**",
+        ".git/**"
+    ],
+    "languageSettings": [
+        {
+            "languageId": "php",
+            "ignoreRegExpList": [
+                "/\\@[a-z]+/",
+                "/\\$[a-z_]+/"
+            ]
+        },
+        {
+            "languageId": "blade",
+            "ignoreRegExpList": [
+                "/\\@[a-z]+/",
+                "/\\{[a-z_]+\\}/"
+            ]
+        }
+    ]
+}
